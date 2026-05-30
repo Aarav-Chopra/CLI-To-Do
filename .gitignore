@@ -1,0 +1,7 @@
+bin/
+*.class
+tasks.json
+tasks-test.json
+.vscode/
+.DS_Store
+*.log
